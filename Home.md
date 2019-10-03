@@ -30,6 +30,6 @@ Implements the following rules when an vehicle activity is added or updated
 
 ## Static Resources
 ### PV_ProcessDashboard 
-This static resource includes all the coder required to construct the dashboard calendar. This Static resource is used by the Process Dashboard and the Supplier dashboard. The static resource implements the following functionality.
-* Date Header
-* Activity List
+This static resource includes all the coder required to construct the dashboard calendar. This Static resource is used by the Process Dashboard and the Supplier dashboard. It implements the following functionality.
+* Date Header - Constructs the array of DateHeaderWrapper which is used for constructing the dashboard's date header. The start date of the header is the minimum Revised Start Date of the vehicle activity and end date of the header will be maximum Revised End Date of the vehicle activity returned while loading the dashboard.
+* Activity List - Constructs the array of VehicleActivityWrapper which is used for displaying the activities on the dashboard. Every Order on the dashboard can be displayed on one or multiple rows if there are overlapping activities. 
