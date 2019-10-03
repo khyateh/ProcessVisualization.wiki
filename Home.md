@@ -1,7 +1,7 @@
 Welcome to the Process Visualization wiki!
 
 # Process Visualization Components
-The following are the list of components defined for Process Visualization app in SFDC
+The following are the list of components defined for Process Visualization app in SFDC. All the metadata components except the Custom objects are prefixed with "PV_"
 
 ## Object Model
 The following shows the object model for the Process Visualization app on SFDC
@@ -29,6 +29,7 @@ Custom object which holds all the supplier information.
 1. OWD - Public
 
 ## Lightning Components
+The following is the list of lightning components
 
 ### Process Dashboard - PV_Dashboard
 Main process dashboard lightning component. Depends on the following SFDC components
