@@ -6,9 +6,23 @@ Welcome to the Process Visualization wiki!
 The following shows the object model for the Process Visualization app on SFDC
 ![](https://www.lucidchart.com/publicSegments/view/1410bd09-5f78-4908-ade2-9753397c028a/image.png)
 
-* Order__c - Custom object which holds the vehicle orders received from OM. Has one to many relationship with the Vehicle_Activity__c custom object
-* Vehicle_Activity__c - Custom object which holds vehicle activities received from QlickSense and any manually added activities in SFDC. References the Supplier__c custom object if the Vehicle Activity is of type "Body Builder"
-* Supplier__c - Custom object which holds all the supplier information.
+### Order__c - Custom object which holds the vehicle orders received from OM. Has one to many master-detail relationship with the Vehicle_Activity__c custom object
+1. OWD - Private - Access granted using Role Hierarchy
+### Vehicle_Activity__c - Custom object which holds vehicle activities received from QlickSense and any manually added activities in SFDC. References the Supplier__c custom object if the Vehicle Activity is of type "Body Builder"
+1. Record Types - This custom object has the following record types defined
+* Body Builder
+* Center Koji
+* Delivery
+* Inspection
+* Internal Workshop
+* Make Up
+* Production
+* Registration
+* Transportation
+2. 1. OWD - Private - Controlled by parent
+
+### Supplier__c - Custom object which holds all the supplier information.
+1. OWD - Private - Public
 
 ## Lightning Components
 
