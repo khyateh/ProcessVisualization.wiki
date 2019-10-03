@@ -21,7 +21,7 @@ Custom object which holds vehicle activities received from QlickSense and any ma
 * Production
 * Registration
 * Transportation
-2. 1. OWD - Private - Controlled by parent
+2. OWD - Private - Controlled by parent
 
 ### Supplier__c
 Custom object which holds all the supplier information.
