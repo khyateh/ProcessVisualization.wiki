@@ -25,7 +25,7 @@ Custom object which holds vehicle activities received from QlickSense and any ma
 
 ### Supplier__c
 Custom object which holds all the supplier information.
-1. OWD - Private - Public
+1. OWD - Public
 
 ## Lightning Components
 
