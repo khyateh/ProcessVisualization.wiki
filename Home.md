@@ -28,3 +28,8 @@ Depends on the following SFDC components
 Implements the following rules when an vehicle activity is added or updated
 * Revised plan start date and end date are always mirrored from Plan start and end date, if the revised dates are not specified while adding and updating the vehicle activity. 
 
+## Static Resources
+### PV_ProcessDashboard 
+This static resource includes all the coder required to construct the dashboard calendar. This Static resource is used by the Process Dashboard and the Supplier dashboard. The static resource implements the following functionality.
+* Date Header
+* Activity List
